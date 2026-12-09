@@ -1,0 +1,10 @@
+{
+  "title": "homebrew-tap",
+  "description": "Homebrew tap for phenix3443 CLI tools.",
+  "navigation": {
+    "Overview": "#overview",
+    "Formulas": "Formula",
+    "Support": "#support"
+  },
+  "badges": []
+}
